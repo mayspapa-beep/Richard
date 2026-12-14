@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>삼원석재 | 거창 화강석</title>
+<meta name="description" content="삼원석재 — 경남 거창 남산농공단지의 화강석 가공 전문. 거창석 경계석·판재석 생산.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;900&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a quarry-cut page. Hero is a polished slab of Geochang granite (canvas speckle);
+   sections stack like cut stone courses, separated by saw-line rules. */
+:root{
+  --bg:#ECEDEB;        /* pale granite */
+  --surface:#F7F7F5;
+  --ink:#1E2225;       /* charcoal */
+  --muted:#5C6368;
+  --line:#CDD0CE;
+  --accent:#3F5E57;    /* weathered moss on stone */
+  --accent-soft:#DCE5E2;
+  --on-accent:#FFFFFF;
+  --f-display:"Noto Serif KR","Nanum Myeongjo",serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --maxw:1140px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141719;--surface:#1C2023;--ink:#E7E8E6;--muted:#A0A7AB;--line:#2E3438;
+  --accent:#8FB8AD;--accent-soft:#22302D;--on-accent:#0F1513;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141719;--surface:#1C2023;--ink:#E7E8E6;--muted:#A0A7AB;--line:#2E3438;
+  --accent:#8FB8AD;--accent-soft:#22302D;--on-accent:#0F1513;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;line-height:1.3;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.label{font-family:var(--f-mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+.brand b{font-family:var(--f-display);font-weight:900;font-size:20px;letter-spacing:.08em}
+.brand small{font-size:12px;color:var(--muted);letter-spacing:.1em}
+nav.menu{display:flex;gap:2px;margin-left:auto}
+nav.menu a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 12px;border-radius:3px;color:var(--muted)}
+nav.menu a:hover{color:var(--ink);background:var(--accent-soft)}
+.call{font-family:var(--f-mono);font-weight:500;text-decoration:none;font-size:14px;border:1px solid var(--ink);padding:7px 12px;border-radius:3px;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:3px;width:40px;height:40px;color:var(--ink);cursor:pointer}
+@media (max-width:820px){
+  nav.menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  nav.menu.open{display:flex}
+  .burger{display:block}
+  .call{display:none}
+}
+
+/* hero: a slab */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#granite{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-block:96px 88px}
+.slab-card{max-width:600px;background:color-mix(in srgb,var(--surface) 90%,transparent);border:1px solid var(--line);padding:40px 40px 36px;backdrop-filter:blur(2px)}
+.hero h1{font-family:var(--f-display);font-weight:900;font-size:clamp(34px,6vw,60px);letter-spacing:.02em;margin-top:16px}
+.hero .lead{color:var(--muted);font-size:17px;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--f-body);text-decoration:none;padding:13px 20px;border-radius:3px;border:1px solid transparent;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn.primary:hover{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn.ghost:hover{background:var(--accent-soft)}
+@media (max-width:560px){.slab-card{padding:28px 22px}.hero .wrap{padding-block:56px}}
+
+section.course{padding-block:88px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:end;margin-bottom:44px}
+.sec-head h2{font-family:var(--f-display);font-weight:600;font-size:clamp(26px,3.6vw,36px);margin-top:12px}
+.sec-head p{color:var(--muted);max-width:34em}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr;gap:12px}section.course{padding-block:64px}}
+
+/* stone facts */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.facts div{padding:24px 24px 26px 0;border-bottom:1px solid var(--line)}
+.facts div+div{padding-left:24px;border-left:1px solid var(--line)}
+.facts b{display:block;font-family:var(--f-display);font-weight:600;font-size:20px;margin-bottom:6px}
+.facts p{font-size:15px;color:var(--muted)}
+.facts small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+@media (max-width:760px){.facts{grid-template-columns:1fr}.facts div+div{padding-left:0;border-left:0}}
+
+/* products */
+.products{background:var(--surface)}
+.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.p-card{border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column}
+.p-card figure{margin:0;aspect-ratio:16/9;max-width:100%;border-bottom:1px solid var(--line);display:grid;place-items:center;background:var(--surface)}
+.p-card figure svg{width:78%;height:auto}
+.p-card .body{padding:24px;display:flex;flex-direction:column;gap:10px}
+.p-card h3{font-family:var(--f-display);font-weight:600;font-size:24px}
+.p-card h3 span{font-family:var(--f-mono);font-size:12px;color:var(--muted);letter-spacing:.12em;margin-left:10px;font-weight:400}
+.p-card p{color:var(--muted)}
+.p-card ul{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.p-card li{font-size:13px;border:1px solid var(--line);padding:3px 10px;border-radius:2px;background:var(--surface)}
+@media (max-width:760px){.p-grid{grid-template-columns:1fr}}
+
+/* finishes */
+.finishes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.fin{border:1px solid var(--line);background:var(--surface)}
+.fin canvas{display:block;width:100%;aspect-ratio:1/1;border-bottom:1px solid var(--line)}
+.fin div{padding:14px 16px 16px}
+.fin b{font-size:16px}
+.fin p{font-size:13.5px;color:var(--muted);margin-top:4px;line-height:1.6}
+@media (max-width:860px){.finishes{grid-template-columns:1fr 1fr}}
+
+/* quote */
+.q-grid{display:grid;grid-template-columns:.8fr 1.4fr;gap:44px;align-items:start}
+.contact{border-top:2px solid var(--ink);padding-top:18px;display:grid;gap:16px}
+.contact dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--muted)}
+.contact dd{margin:4px 0 0;font-size:18px;font-weight:600;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-variant-numeric:tabular-nums}
+.copy{font:500 11px var(--f-mono);border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:3px 8px;border-radius:2px;cursor:pointer}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+form{background:var(--surface);border:1px solid var(--line);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+form .full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-size:14px;font-weight:600}
+.req{color:var(--accent);margin-left:3px}
+.field input,.field select,.field textarea{font:15px var(--f-body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:2px;padding:11px 12px;width:100%}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.hint{font-size:12px;color:var(--muted)}
+.invalid input,.invalid textarea{border-color:#B3261E}
+.err{font-size:12px;color:#B3261E}
+.status{border:1px solid var(--accent);background:var(--accent-soft);padding:16px;font-size:14px}
+.status pre{white-space:pre-wrap;font:12px/1.6 var(--f-mono);background:var(--bg);border:1px solid var(--line);padding:12px;margin:10px 0}
+@media (max-width:820px){.q-grid{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:22px}}
+
+.loc .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.addr{font-family:var(--f-display);font-weight:600;font-size:24px;line-height:1.5;margin-top:14px}
+.addr small{display:block;font-family:var(--f-body);font-size:14px;color:var(--muted);font-weight:400;margin-top:4px}
+.maplinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.loc-note{border:1px solid var(--line);background:var(--surface);padding:24px;font-size:15px;color:var(--muted)}
+.loc-note b{color:var(--ink)}
+@media (max-width:760px){.loc .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#B9BEC1;font-size:13px}
+footer .wrap{padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+footer b{color:#F2F2F0;font-family:var(--f-display);letter-spacing:.08em;font-size:15px}
+footer p{margin-top:4px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="삼원석재 처음으로">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="22" width="36" height="14" fill="var(--ink)"/>
+        <rect x="6" y="12" width="28" height="9" fill="var(--ink)" opacity=".7"/>
+        <rect x="11" y="4" width="18" height="7" fill="var(--accent)"/>
+      </svg>
+      <span><b>삼원석재</b> <small>SAMWON STONE</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#stone">거창석</a>
+      <a href="#products">제품</a>
+      <a href="#finish">가공 마감</a>
+      <a href="#quote">견적 문의</a>
+      <a href="#location">오시는 길</a>
+    </nav>
+    <a class="call" href="tel:0559427687">055-942-7687</a>
+    <button class="burger" id="burger" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="granite" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="slab-card">
+        <div class="label">Geochang Granite · 거창 남산농공단지</div>
+        <h1>거창의 돌을<br>바르게 다듬습니다</h1>
+        <p class="lead">삼원석재는 국내 대표 화강석 산지인 경남 거창에서 화강석 경계석과 판재석을 생산합니다. 현장 규격에 맞춰 자르고 다듬어 공급합니다.</p>
+        <div class="cta">
+          <a class="btn primary" href="#quote">견적 문의하기 →</a>
+          <a class="btn ghost" href="#products">제품 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="course" id="stone">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="label">Why Geochang</div><h2>거창석을 쓰는 이유</h2></div>
+        <p>거창은 포천·익산과 함께 국내 3대 화강석 채석 단지로 꼽힙니다. 삼원석재는 그 한가운데, 위천면 남산농공단지에 있습니다.</p>
+      </div>
+      <div class="facts">
+        <div><b>밝고 균일한 색</b><p>국내에서 나는 화강석 가운데 가장 밝은 색을 띠고, 무늬와 광물 입자가 고릅니다.</p></div>
+        <div><b>녹이 잘 슬지 않는 돌</b><p>녹 발생률이 낮아 오래 지나도 화강석 고유의 색을 유지합니다.</p></div>
+        <div><b>단단하고 친환경적</b><p>내구성이 강하고 자연방사선 함량이 낮아 건축·조경 자재로 쓰기 좋습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="course products" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="label">Products</div><h2>주요 제품</h2></div>
+        <p>도로·보도·조경 현장에 들어가는 화강석 제품을 규격에 맞춰 가공합니다. 필요한 치수와 수량을 알려주시면 견적을 드립니다.</p>
+      </div>
+      <div class="p-grid">
+        <article class="p-card">
+          <figure aria-hidden="true">
+            <svg viewBox="0 0 320 180">
+              <rect x="0" y="120" width="320" height="60" fill="var(--line)"/>
+              <rect x="0" y="112" width="320" height="8" fill="var(--muted)" opacity=".35"/>
+              <g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5">
+                <path d="M20 112 V70 Q20 64 26 64 H100 V112 Z"/>
+                <path d="M100 112 V64 H190 V112 Z"/>
+                <path d="M190 112 V64 H280 V112 Z"/>
+              </g>
+              <path d="M280 64 H300 V112 H280" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <text x="24" y="150" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--ink)">CURB · 경계석</text>
+            </svg>
+          </figure>
+          <div class="body">
+            <h3>경계석<span>CURB STONE</span></h3>
+            <p>차도와 보도, 화단의 경계를 나누는 화강석입니다. 직선형과 곡선형 등 현장 도면에 맞춰 제작합니다.</p>
+            <ul><li>도로·보도</li><li>단지 조경</li><li>화단 경계</li></ul>
+          </div>
+        </article>
+        <article class="p-card">
+          <figure aria-hidden="true">
+            <svg viewBox="0 0 320 180">
+              <g stroke="var(--ink)" stroke-width="1.5">
+                <path d="M40 120 L150 150 L290 110 L180 84 Z" fill="var(--bg)"/>
+                <path d="M40 120 V130 L150 160 V150" fill="var(--line)"/>
+                <path d="M150 160 L290 120 V110" fill="var(--line)"/>
+                <path d="M60 98 L160 124 L280 90 L180 68 Z" fill="var(--surface)"/>
+                <path d="M60 98 V106 L160 132 V124" fill="var(--line)"/>
+                <path d="M160 132 L280 98 V90" fill="var(--line)"/>
+              </g>
+              <text x="24" y="30" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--ink)">SLAB · 판재석</text>
+            </svg>
+          </figure>
+          <div class="body">
+            <h3>판재석<span>SLAB</span></h3>
+            <p>바닥 포장, 계단, 벽체 마감에 쓰는 판 형태의 화강석입니다. 두께와 크기, 표면 마감을 선택해 주문할 수 있습니다.</p>
+            <ul><li>바닥 포장</li><li>계단·디딤돌</li><li>벽체 마감</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="course" id="finish">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="label">Surface Finish</div><h2>표면 가공 마감</h2></div>
+        <p>같은 거창석이라도 표면을 어떻게 다듬느냐에 따라 느낌과 미끄럼 저항이 달라집니다. 쓰임새에 맞는 마감을 상담해 드립니다.</p>
+      </div>
+      <div class="finishes">
+        <div class="fin"><canvas data-finish="cut" aria-hidden="true"></canvas><div><b>커팅</b><p>절단면 그대로의 매끈한 면. 정확한 치수가 필요한 곳에.</p></div></div>
+        <div class="fin"><canvas data-finish="burner" aria-hidden="true"></canvas><div><b>버너</b><p>불꽃으로 표면을 일으킨 거친 면. 미끄럼을 줄여 바닥재에 많이 씁니다.</p></div></div>
+        <div class="fin"><canvas data-finish="chisel" aria-hidden="true"></canvas><div><b>잔다듬</b><p>정으로 고르게 쪼아 낸 면. 차분하고 자연스러운 질감.</p></div></div>
+        <div class="fin"><canvas data-finish="rough" aria-hidden="true"></canvas><div><b>혹두기</b><p>돌의 볼록한 결을 살린 면. 경계석과 조경석에 어울립니다.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="course" id="quote">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="label">Quote</div><h2>견적 문의</h2></div>
+        <p>제품, 규격, 수량, 납품 현장을 알려주시면 확인 후 연락드립니다. 급하신 경우 전화가 가장 빠릅니다.</p>
+      </div>
+      <div class="q-grid">
+        <dl class="contact">
+          <div><dt>TEL</dt><dd><span>055-942-7687</span><button class="copy" type="button" data-copy="055-942-7687">복사</button></dd></div>
+          <div><dt>ADDRESS</dt><dd style="font-size:16px;font-weight:500">경남 거창군 위천면 남산리 105-7</dd></div>
+        </dl>
+        <form id="qform" novalidate>
+          <div class="field"><label for="q-name">회사·성함<span class="req">*</span></label><input id="q-name" name="name" required autocomplete="organization"></div>
+          <div class="field"><label for="q-phone">연락처<span class="req">*</span></label><input id="q-phone" name="phone" type="tel" required inputmode="tel"></div>
+          <div class="field"><label for="q-prod">제품</label>
+            <select id="q-prod" name="product"><option>경계석</option><option>판재석</option><option>기타·상담 필요</option></select></div>
+          <div class="field"><label for="q-fin">표면 마감</label>
+            <select id="q-fin" name="finish"><option>미정</option><option>커팅</option><option>버너</option><option>잔다듬</option><option>혹두기</option></select></div>
+          <div class="field"><label for="q-size">규격 (가로×세로×두께)</label><input id="q-size" name="size" placeholder="예: 1000×300×150 mm"></div>
+          <div class="field"><label for="q-qty">수량</label><input id="q-qty" name="qty" placeholder="예: 200개 또는 300 m"></div>
+          <div class="field full"><label for="q-email">이메일</label><input id="q-email" name="email" type="email" autocomplete="email" placeholder="견적서를 메일로 받으실 경우"></div>
+          <div class="field full"><label for="q-site">납품 현장 (지역)</label><input id="q-site" name="site" placeholder="예: 대구 수성구 아파트 조경 현장"></div>
+          <div class="field full"><label for="q-msg">요청 내용<span class="req">*</span></label><textarea id="q-msg" name="message" required></textarea><span class="hint">도면이 있으면 통화 후 보내주셔도 됩니다.</span></div>
+          <input type="text" name="_honey" id="q-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <div class="full"><button class="btn primary" type="submit" id="q-submit">견적 문의 보내기 →</button></div>
+          <div class="full status" id="qstatus" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="course loc" id="location">
+    <div class="wrap">
+      <div>
+        <div class="label">Location</div>
+        <p class="addr">경상남도 거창군 위천면 남산리 105-7<small>거창 남산농공단지 내 · 삼원석재</small></p>
+        <div class="maplinks">
+          <a class="btn ghost" href="https://map.naver.com/p/search/%EA%B1%B0%EC%B0%BD%20%EC%82%BC%EC%9B%90%EC%84%9D%EC%9E%AC" target="_blank" rel="noopener">네이버 지도 ↗</a>
+          <a class="btn ghost" href="https://map.kakao.com/?q=%EA%B1%B0%EC%B0%BD%20%EC%9C%84%EC%B2%9C%EB%A9%B4%20%EB%82%A8%EC%82%B0%EB%A6%AC%20105-7" target="_blank" rel="noopener">카카오맵 ↗</a>
+        </div>
+      </div>
+      <div class="loc-note"><b>방문 전 전화 주세요.</b><br>작업장과 야적장이 함께 있어, 제품을 직접 보러 오시는 경우 미리 연락 주시면 안내해 드립니다.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>삼원석재</b><p>경상남도 거창군 위천면 남산리 105-7 · TEL 055-942-7687</p></div>
+    <p>© <span id="yr">2026</span> 삼원석재</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  var burger=document.getElementById("burger"), menu=document.getElementById("menu");
+  burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",String(o));});
+  menu.addEventListener("click",function(e){if(e.target.closest("a")){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");}});
+
+  function copyText(t,btn){
+    var done=function(){if(btn){var o=btn.textContent;btn.textContent="복사됨";setTimeout(function(){btn.textContent=o;},1300);}};
+    try{navigator.clipboard.writeText(t).then(done,function(){fb(t);done();});}catch(e){fb(t);done();}
+  }
+  function fb(t){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");}catch(e){}a.remove();}
+  document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){copyText(b.dataset.copy,b);});});
+
+  // seeded random so the stone looks the same every visit
+  function rng(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;};}
+  var dark=function(){return getComputedStyle(document.documentElement).getPropertyValue("--bg").trim().toLowerCase()==="#141719";};
+
+  function granite(cv,opts){
+    var r=cv.getBoundingClientRect(), dpr=Math.min(window.devicePixelRatio||1,2);
+    var W=Math.max(1,r.width), H=Math.max(1,r.height);
+    cv.width=W*dpr; cv.height=H*dpr;
+    var c=cv.getContext("2d"); c.setTransform(dpr,0,0,dpr,0,0);
+    var R=rng(opts.seed||7), d=dark();
+    c.fillStyle=d?"#22272A":"#D9DAD7"; c.fillRect(0,0,W,H);
+    var n=Math.floor(W*H/(opts.density||22));
+    for(var i=0;i<n;i++){
+      var x=R()*W,y=R()*H,s=R()*(opts.size||2.6)+.4,k=R();
+      c.fillStyle = k<.18 ? (d?"#0B0D0E":"#2A2D30") : k<.42 ? (d?"#3A4045":"#9EA2A2") : k<.5 ? (d?"#4E3F3A":"#B9A79C") : (d?"#5A6064":"#F4F4F1");
+      c.globalAlpha=.55+R()*.45;
+      c.beginPath(); c.ellipse(x,y,s,s*(.6+R()*.6),R()*3.14,0,6.283); c.fill();
+    }
+    c.globalAlpha=1;
+    if(opts.finish==="cut"){ var g=c.createLinearGradient(0,0,W,H); g.addColorStop(0,"rgba(255,255,255,.18)"); g.addColorStop(.5,"rgba(255,255,255,0)"); c.fillStyle=g; c.fillRect(0,0,W,H); }
+    if(opts.finish==="burner"){ for(var j=0;j<W*H/30;j++){c.fillStyle=R()<.5?"rgba(255,255,255,.22)":"rgba(0,0,0,.14)";c.fillRect(R()*W,R()*H,1.2,1.2);} }
+    if(opts.finish==="chisel"){ c.strokeStyle=d?"rgba(255,255,255,.12)":"rgba(0,0,0,.16)"; c.lineWidth=1; for(var y2=4;y2<H;y2+=5){c.beginPath();for(var x2=0;x2<W;x2+=4){c.lineTo(x2,y2+(R()-.5)*1.6);}c.stroke();} }
+    if(opts.finish==="rough"){ for(var m=0;m<9;m++){var cx=R()*W,cy=R()*H,rad=W*(.18+R()*.2);var gr=c.createRadialGradient(cx-rad*.3,cy-rad*.3,2,cx,cy,rad);gr.addColorStop(0,"rgba(255,255,255,.25)");gr.addColorStop(1,"rgba(0,0,0,.18)");c.fillStyle=gr;c.beginPath();c.arc(cx,cy,rad,0,6.283);c.fill();} }
+  }
+  function drawAll(){
+    granite(document.getElementById("granite"),{seed:11,density:18,size:3.2});
+    var seeds={cut:3,burner:5,chisel:9,rough:13};
+    document.querySelectorAll("canvas[data-finish]").forEach(function(cv){granite(cv,{seed:seeds[cv.dataset.finish],density:14,size:2.4,finish:cv.dataset.finish});});
+  }
+  drawAll();
+  var t; window.addEventListener("resize",function(){clearTimeout(t);t=setTimeout(drawAll,150);});
+  try{window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",drawAll);}catch(e){}
+
+  // quote form → FormSubmit delivers to the sales inbox. The first submission sends an
+  // activation e-mail to this address; click it once to start receiving inquiries.
+  var QUOTE_EMAIL="mayspapa@gmail.com";
+  var ENDPOINT="https://formsubmit.co/ajax/"+QUOTE_EMAIL;
+  var f=document.getElementById("qform"), st=document.getElementById("qstatus"), sb=document.getElementById("q-submit");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var ok=true;
+    f.querySelectorAll(".field").forEach(function(x){x.classList.remove("invalid");var m=x.querySelector(".err");if(m)m.remove();});
+    f.querySelectorAll("[required]").forEach(function(el){if(!el.value.trim()){ok=false;var p=el.closest(".field");p.classList.add("invalid");var m=document.createElement("span");m.className="err";m.textContent="필수 항목입니다.";p.appendChild(m);}});
+    if(!ok){f.querySelector(".invalid input, .invalid textarea").focus();return;}
+    var d={};new FormData(f).forEach(function(v,k){d[k]=v;});
+    if(d._honey) return; delete d._honey;
+    var text=["[삼원석재 견적 문의]","회사·성함: "+d.name,"연락처: "+d.phone,"이메일: "+(d.email||"-"),"제품: "+d.product,"표면 마감: "+d.finish,"규격: "+(d.size||"-"),"수량: "+(d.qty||"-"),"현장: "+(d.site||"-"),"요청 내용:",d.message].join("\n");
+    var payload=Object.assign({},d,{_subject:"[삼원석재 견적] "+d.product+" - "+d.name,_template:"table",_captcha:"false"});
+    if(d.email) payload._replyto=d.email;
+    var label=sb.innerHTML; sb.disabled=true; sb.textContent="보내는 중…"; st.hidden=true;
+    fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==="false")throw new Error("fail");});})
+      .then(function(){st.innerHTML="";st.textContent="견적 문의가 접수되었습니다. 확인 후 연락드리겠습니다.";st.hidden=false;f.reset();st.scrollIntoView({block:"nearest",behavior:"smooth"});})
+      .catch(function(){showFallback(text);})
+      .finally(function(){sb.disabled=false;sb.innerHTML=label;});
+  });
+  function showFallback(text){
+    st.innerHTML="";
+    var p=document.createElement("p");p.textContent="지금은 문의를 바로 보낼 수 없습니다. 아래 내용을 복사해 문자로 보내주시거나, 055-942-7687로 전화 주세요.";
+    var pre=document.createElement("pre");pre.textContent=text;
+    var b=document.createElement("button");b.type="button";b.className="copy";b.textContent="내용 복사";b.addEventListener("click",function(){copyText(text,b);});
+    st.appendChild(p);st.appendChild(pre);st.appendChild(b);st.hidden=false;st.scrollIntoView({block:"nearest",behavior:"smooth"});
+  }
+})();
+</script>
+</body>
+</html>
